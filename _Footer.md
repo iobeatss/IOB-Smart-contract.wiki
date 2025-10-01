@@ -1,3 +1,3 @@
 ---
 
-✍️ Maintained by the IO Beats Smart Contract Team
+✍️ Maintained by the iO Beats Smart Contract Team
