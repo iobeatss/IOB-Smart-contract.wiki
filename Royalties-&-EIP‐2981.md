@@ -16,4 +16,4 @@ To support artists and the IO Beats ecosystem, we implement **EIP-2981** for NFT
 
 ---
 
-⬅️ [← ERC-721 NFT Contracts](./ERC721-Contracts) | [Next: Deployment Guide →](./Deployment-Guide)
+⬅️ [← ERC-721 NFT Contracts](./ERC‐721-Contracts) | [Next: Deployment Guide →](./Deployment-Guide)
