@@ -16,3 +16,7 @@ IO Beats uses ERC-721 for **NFT albums, event passes, and collectibles**.
 
 ## 📂 Repository
 👉 [BeatsApe Repo](https://github.com/iobeatss/BeatsApe)
+
+---
+
+⬅️ [← ERC-20 Contracts](./ERC20-Contracts) | [Next: Royalties →](./Royalties)
