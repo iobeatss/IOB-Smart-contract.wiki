@@ -14,6 +14,6 @@ This space centralizes all documentation related to our **smart contracts**, inc
 
 ---
 
-➡️ [Next: ERC-20 Contracts →](./ERC20-Contracts)
+➡️ [Next: ERC-20 Contracts →](./ERC‐20-Contracts)
 
 
