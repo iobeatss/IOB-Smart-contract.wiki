@@ -22,3 +22,7 @@ The $IOB token is deployed across **5 blockchains**:
 
 ## 📂 Repository
 👉 [IOB Smart Contract Repo](https://github.com/iobeatss/IOB-Smart-contract)
+
+---
+
+⬅️ [← Home](./Home) | [Next: ERC-721 NFT Contracts →](./ERC721-Contracts)
