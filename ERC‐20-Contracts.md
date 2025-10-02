@@ -25,4 +25,4 @@ The $IOB token is deployed across **5 blockchains**:
 
 ---
 
-⬅️ [← Home](./Home) | [Next: ERC-721 NFT Contracts →](./ERC721-Contracts)
+⬅️ [← Home](./Home) | [Next: ERC-721 NFT Contracts →](./ERC‐721-Contracts)
