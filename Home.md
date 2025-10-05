@@ -3,9 +3,6 @@
        alt="IO Beats Treasury Banner" width="100%" />
 </p>
 
-
-# 🎶 iO Beats — Smart Contracts  
-
 [![Solidity](https://img.shields.io/badge/Solidity-0.8.24-blue.svg?logo=solidity)](https://docs.soliditylang.org/en/v0.8.24/)  
 [![OpenZeppelin](https://img.shields.io/badge/OpenZeppelin-Library-orange.svg)](https://docs.openzeppelin.com/contracts)  
 [![Audit](https://img.shields.io/badge/Audit-Cyberscope-brightgreen.svg)](./audit.pdf)  
