@@ -12,7 +12,7 @@
 [![Security Policy](https://img.shields.io/badge/Security-Policy-red.svg)](./SECURITY.md)  
 [![Changelog](https://img.shields.io/badge/Changelog-Maintained-blueviolet.svg)](./CHANGELOG.md)  
 
-# 🧾 IO Beats — Smart Contracts Wiki
+# 🧾 IO Beats — Smart Contracts
 
 Welcome to the **IO Beats Smart Contracts Wiki**.  
 This space centralizes all documentation related to our **smart contracts**, including ERC-20, ERC-721, royalties, audits, and deployment details.
